@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctors - HealthEase</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="logo"><a href="#"><i class="hgi hgi-stroke hgi-clinic"></i>HeathEase</a></div>
+            <ul class="nav-ul">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="doctors.html" class="active">Doctors</a></li>
+                <li><a href="appointment.html">Appointments</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="appointment-btn">
+                <button><a href="appointment.html">Book Appointment</a></button>
+                <div class="nav-toggle">
+                    <i class="hgi hgi-stroke hgi-menu-01" id="hamgburger-open"></i>
+                    <i class="hgi hgi-stroke hgi-cancel-01" id="hamburger-close"></i>
+                </div>
+                <div class="theme-toggle"></div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Doctors Hero Section -->
+        <section class="doctors-hero">
+            <div class="doctors-hero-content">
+                <h1>Our Expert <span>Doctors</span></h1>
+                <p>Meet our team of highly qualified medical professionals dedicated to your health</p>
+            </div>
+        </section>
+
+        <!--Filter Section -->
+        <section class="filter-section">
+            <div class="filter-container">
+                <button class="filter-btn active" data-department="all">All Departments</button>
+                <button class="filter-btn" data-department="cardiology">Cardiology</button>
+                <button class="filter-btn" data-department="neurology">Neurology</button>
+                <button class="filter-btn" data-department="pediatrics">Pediatrics</button>
+                <button class="filter-btn" data-department="orthopedics">Orthopedics</button>
+                <button class="filter-btn" data-department="dermatology">Dermatology</button>
+                <button class="filter-btn" data-department="emergency">Emergency</button>
+            </div>
+        </section>
+
+        <!-- Doctors Grid -->
+        <section class="doctors-grid-section">
+            <div class="doctors-container">
+                <!-- Doctor Card 1 -->
+                <div class="doctor-card" data-department="cardiology">
+                    <div class="doctor-image">
+                        <img src="img/doctor_cardiology.png" alt="Dr. Michael Anderson">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Michael Anderson</h3>
+                        <p class="doctor-specialty">Cardiologist</p>
+                        <p class="doctor-experience">15+ Years Experience</p>
+                        <p class="doctor-description">Expert in heart diseases and cardiovascular care</p>
+                        <button class="book-btn">Book Appointment</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 2 -->
+                <div class="doctor-card" data-department="neurology">
+                    <div class="doctor-image">
+                        <img src="img/doctor_neurology.png" alt="Dr. Sarah Johnson">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Sarah Johnson</h3>
+                        <p class="doctor-specialty">Neurologist</p>
+                        <p class="doctor-experience">12+ Years Experience</p>
+                        <p class="doctor-description">Specialized in brain and nervous system disorders</p>
+                        <button class="book-btn">Book Appointment</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 3 -->
+                <div class="doctor-card" data-department="pediatrics">
+                    <div class="doctor-image">
+                        <img src="img/doctor_pediatrics.png" alt="Dr. Emily Chen">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Emily Chen</h3>
+                        <p class="doctor-specialty">Pediatrician</p>
+                        <p class="doctor-experience">10+ Years Experience</p>
+                        <p class="doctor-description">Compassionate care for children and adolescents</p>
+                        <button class="book-btn">Book Appointment</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 4 -->
+                <div class="doctor-card" data-department="orthopedics">
+                    <div class="doctor-image">
+                        <img src="img/doctor_orthopedics.png" alt="Dr. Robert Martinez">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Robert Martinez</h3>
+                        <p class="doctor-specialty">Orthopedic Surgeon</p>
+                        <p class="doctor-experience">18+ Years Experience</p>
+                        <p class="doctor-description">Expert in bone and joint surgeries</p>
+                        <button class="book-btn">Book Appointment</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 5 -->
+                <div class="doctor-card" data-department="dermatology">
+                    <div class="doctor-image">
+                        <img src="img/doctor_dermatology.png" alt="Dr. Priya Patel">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Priya Patel</h3>
+                        <p class="doctor-specialty">Dermatologist</p>
+                        <p class="doctor-experience">8+ Years Experience</p>
+                        <p class="doctor-description">Specialized in medical and cosmetic dermatology</p>
+                        <button class="book-btn">Book Appointment</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 6 -->
+                <div class="doctor-card" data-department="emergency">
+                    <div class="doctor-image">
+                        <img src="img/doctor_emergency.png" alt="Dr. James Wilson">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. James Wilson</h3>
+                        <p class="doctor-specialty">Emergency Medicine</p>
+                        <p class="doctor-experience">14+ Years Experience</p>
+                        <p class="doctor-description">24/7 emergency care and critical treatment</p>
+                        <button class="book-btn">Book Appointment</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <!-- Footer Top -->
+            <div class="footer-top">
+                <!-- Footer Logo & About -->
+                <div class="footer-column footer-about">
+                    <div class="footer-logo">
+                        <i class="hgi hgi-solid hgi-home-03"></i>
+                        <i class="hgi hgi-stroke hgi-clinic"></i>
+                        <span>HeathEase</span>
+                    </div>
+                </div>
+
+                <!-- About Us Section -->
+                <div class="footer-column">
+                    <h3>ABOUT US</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor congiat righ.</p>
+                    <p>Lorem ipsum dolor sit amet, adipisicing elit.</p>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-column footer-contact">
+                    <h3 class="contact-phone">+92 <span>324 000000 </span></h3>
+                    <p>muhammadshaarif@gmail.com</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p class="copyright">Copyright ©2026 All rights reserved</p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="hgi hgi-stroke hgi-new-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="hgi hgi-stroke hgi-facebook-02"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="hgi hgi-stroke hgi-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="hgi hgi-stroke hgi-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
