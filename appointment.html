@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthEase - Appointment</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="logo"><a href="#"><i class="hgi hgi-stroke hgi-clinic"></i>HeathEase</a></div>
+            <ul class="nav-ul">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="appointment.html" class="active">Appointments</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="appointment-btn">
+                <button><a href="appointment.html">Book Appointment</a></button>
+                <div class="theme-toggle">
+                    <i class="hgi hgi-stroke hgi-sun-03" id="sun"></i>
+                    <i class="hgi hgi-stroke hgi-moon-02" id="moon"></i>
+                </div>
+                <div class="nav-toggle">
+                    <i class="hgi hgi-stroke hgi-menu-01" id="hamgburger-open"></i>
+                    <i class="hgi hgi-stroke hgi-cancel-01" id="hamburger-close"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Appointment Hero Section -->
+        <section class="appointment-hero">
+            <div class="appointment-hero-content">
+                <h1>Book Your <span>Appointment</span></h1>
+                <p>Schedule a visit with our expert doctors at your convenience</p>
+            </div>
+        </section>
+
+        <!-- Appointment Info Section -->
+        <section class="appointment-info-section">
+            <div class="appointment-info-container">
+                <div class="info-card-small">
+                    <i class="hgi hgi-stroke hgi-time-04"></i>
+                    <h3>Quick & Easy</h3>
+                    <p>Book your appointment in less than 2 minutes</p>
+                </div>
+                <div class="info-card-small">
+                    <i class="hgi hgi-stroke hgi-calendar-03"></i>
+                    <h3>Flexible Scheduling</h3>
+                    <p>Choose from multiple available time slots</p>
+                </div>
+                <div class="info-card-small">
+                    <i class="hgi hgi-stroke hgi-user-check-01"></i>
+                    <h3>Expert Care</h3>
+                    <p>Meet with highly qualified medical professionals</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Guidelines -->
+        <section class="appointment-guidelines-section">
+            <div class="guidelines-container">
+                <h2>Before You Book</h2>
+                <div class="guidelines-grid">
+                    <div class="guideline-item">
+                        <div class="guideline-number">1</div>
+                        <div class="guideline-content">
+                            <h4>Choose Your Doctor</h4>
+                            <p>Select the specialist that matches your medical needs</p>
+                        </div>
+                    </div>
+                    <div class="guideline-item">
+                        <div class="guideline-number">2</div>
+                        <div class="guideline-content">
+                            <h4>Select Date & Time</h4>
+                            <p>Pick a convenient date and available time slot</p>
+                        </div>
+                    </div>
+                    <div class="guideline-item">
+                        <div class="guideline-number">3</div>
+                        <div class="guideline-content">
+                            <h4>Arrive 15 Minutes Early</h4>
+                            <p>Please come 15 minutes before your scheduled time</p>
+                        </div>
+                    </div>
+                    <div class="guideline-item">
+                        <div class="guideline-number">4</div>
+                        <div class="guideline-content">
+                            <h4>Bring Required Documents</h4>
+                            <p>ID card, insurance details, and previous medical records if any</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Booking Section -->
+        <section class="appointment-booking-section">
+            <div class="booking-container">
+                <!-- Booking Form -->
+                <div class="booking-form-wrapper" id="bookingFormWrapper">
+                    <div class="form-header">
+                        <h2>Schedule Your Visit</h2>
+                        <p>Fill in the details below to book your appointment</p>
+                    </div>
+
+                    <form class="booking-form" id="bookingForm">
+                        <!-- Doctor Selection -->
+                        <div class="form-group">
+                            <label for="doctor">Select Doctor</label>
+                            <select id="doctor" name="doctor" required>
+                                <option value="">Choose a doctor...</option>
+                                <option value="Dr. Michael Anderson - Cardiologist">Dr. Michael Anderson - Cardiologist
+                                </option>
+                                <option value="Dr. Sarah Johnson - Neurologist">Dr. Sarah Johnson - Neurologist</option>
+                                <option value="Dr. Emily Chen - Pediatrician">Dr. Emily Chen - Pediatrician</option>
+                                <option value="Dr. Robert Martinez - Orthopedic Surgeon">Dr. Robert Martinez -
+                                    Orthopedic Surgeon</option>
+                                <option value="Dr. Priya Patel - Dermatologist">Dr. Priya Patel - Dermatologist</option>
+                                <option value="Dr. James Wilson - Emergency Medicine">Dr. James Wilson - Emergency
+                                    Medicine</option>
+                            </select>
+                        </div>
+
+                        <!-- Name and Email -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="patientName">Full Name</label>
+                                <input type="text" id="patientName" name="patientName" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="patientEmail">Email Address</label>
+                                <input type="email" id="patientEmail" name="patientEmail" required>
+                            </div>
+                        </div>
+
+                        <!-- Phone and Date -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="patientPhone">Phone Number</label>
+                                <input type="tel" id="patientPhone" name="patientPhone" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="appointmentDate">Appointment Date</label>
+                                <input type="date" id="appointmentDate" name="appointmentDate" required>
+                            </div>
+                        </div>
+
+                        <!-- Time Slots -->
+                        <div class="form-group">
+                            <label>Select Time Slot</label>
+                            <div class="time-slots">
+                                <input type="radio" id="slot1" name="timeSlot" value="09:00 AM" required>
+                                <label for="slot1" class="time-slot-btn">09:00 AM</label>
+
+                                <input type="radio" id="slot2" name="timeSlot" value="10:00 AM">
+                                <label for="slot2" class="time-slot-btn">10:00 AM</label>
+
+                                <input type="radio" id="slot3" name="timeSlot" value="11:00 AM">
+                                <label for="slot3" class="time-slot-btn">11:00 AM</label>
+
+                                <input type="radio" id="slot4" name="timeSlot" value="02:00 PM">
+                                <label for="slot4" class="time-slot-btn">02:00 PM</label>
+
+                                <input type="radio" id="slot5" name="timeSlot" value="03:00 PM">
+                                <label for="slot5" class="time-slot-btn">03:00 PM</label>
+
+                                <input type="radio" id="slot6" name="timeSlot" value="04:00 PM">
+                                <label for="slot6" class="time-slot-btn">04:00 PM</label>
+                            </div>
+                        </div>
+
+                        <!-- Additional Notes -->
+                        <div class="form-group">
+                            <label for="notes">Additional Notes (Optional)</label>
+                            <textarea id="notes" name="notes" rows="4"
+                                placeholder="Any specific concerns or requirements..."></textarea>
+                        </div>
+
+                        <button type="submit" class="book-appointment-btn">Book Appointment</button>
+                    </form>
+                </div>
+
+                <!-- Confirmation Section (Hidden by default) -->
+                <div class="confirmation-wrapper" id="confirmationWrapper" style="display: none;">
+                    <div class="confirmation-content">
+                        <div class="confirmation-icon">
+                            <i class="hgi hgi-stroke hgi-checkmark-circle-02"></i>
+                        </div>
+                        <h2>Appointment Confirmed!</h2>
+                        <p>Your appointment has been successfully booked</p>
+
+                        <div class="appointment-details">
+                            <div class="detail-item">
+                                <strong>Doctor:</strong>
+                                <span id="confirmDoctor"></span>
+                            </div>
+                            <div class="detail-item">
+                                <strong>Patient Name:</strong>
+                                <span id="confirmName"></span>
+                            </div>
+                            <div class="detail-item">
+                                <strong>Email:</strong>
+                                <span id="confirmEmail"></span>
+                            </div>
+                            <div class="detail-item">
+                                <strong>Phone:</strong>
+                                <span id="confirmPhone"></span>
+                            </div>
+                            <div class="detail-item">
+                                <strong>Date:</strong>
+                                <span id="confirmDate"></span>
+                            </div>
+                            <div class="detail-item">
+                                <strong>Time:</strong>
+                                <span id="confirmTime"></span>
+                            </div>
+                        </div>
+
+                        <p class="confirmation-note">A confirmation email has been sent to your email address</p>
+
+                        <button class="new-appointment-btn" id="newAppointmentBtn">Book Another Appointment</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <!-- Footer Top -->
+            <div class="footer-top">
+                <!-- Footer Logo & About -->
+                <div class="footer-column footer-about">
+                    <div class="footer-logo">
+                        <i class="hgi hgi-solid hgi-home-03"></i>
+                        <i class="hgi hgi-stroke hgi-clinic"></i>
+                        <span>HeathEase</span>
+                    </div>
+                </div>
+
+                <!-- About Us Section -->
+                <div class="footer-column">
+                    <h3>ABOUT US</h3>
+                    <p>HealthEase is committed to delivering exceptional healthcare services with compassion and
+                        expertise.</p>
+                    <p>Your well-being is our mission, and your health is our priority.</p>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-column footer-contact">
+                    <h3 class="contact-phone">+92 <span>324 000000 </span></h3>
+                    <p>muhammadshaarif@gmail.com</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p class="copyright">Copyright ©2026 All rights reserved</p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="hgi hgi-stroke hgi-new-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="hgi hgi-stroke hgi-facebook-02"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="hgi hgi-stroke hgi-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="hgi hgi-stroke hgi-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

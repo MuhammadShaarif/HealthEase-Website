@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthEase - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="logo"><a href="#"><i class="hgi hgi-stroke hgi-clinic"></i>HeathEase</a></div>
+            <ul class="nav-ul">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="appointment.html">Appointments</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="appointment-btn">
+                <button><a href="appointment.html">Book Appointment</a></button>
+                <div class="theme-toggle">
+                    <i class="hgi hgi-stroke hgi-sun-03" id="sun"></i>
+                    <i class="hgi hgi-stroke hgi-moon-02" id="moon"></i>
+                </div>
+                <div class="nav-toggle">
+                    <i class="hgi hgi-stroke hgi-menu-01" id="hamgburger-open"></i>
+                    <i class="hgi hgi-stroke hgi-cancel-01" id="hamburger-close"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Contact Hero Section -->
+        <section class="contact-hero">
+            <div class="contact-hero-content">
+                <h1>Get In <span>Touch</span></h1>
+                <p>We're here to help and answer any questions you might have</p>
+            </div>
+        </section>
+
+        <!-- Contact Info Section -->
+        <section class="contact-info-section">
+            <div class="contact-info-container">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="hgi hgi-stroke hgi-call"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>+92 324 000000</p>
+                    <p>Mon-Fri, 9am-6pm</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="hgi hgi-stroke hgi-mail-01"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>muhammadshaarif@gmail.com</p>
+                    <p>We'll respond within 24 hours</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="hgi hgi-stroke hgi-location-01"></i>
+                    </div>
+                    <h3>Location</h3>
+                    <p>123 Medical Street</p>
+                    <p>City, State 12345</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-form-section">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you as soon as possible</p>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <!-- Footer Top -->
+            <div class="footer-top">
+                <!-- Footer Logo & About -->
+                <div class="footer-column footer-about">
+                    <div class="footer-logo">
+                        <i class="hgi hgi-solid hgi-home-03"></i>
+                        <i class="hgi hgi-stroke hgi-clinic"></i>
+                        <span>HeathEase</span>
+                    </div>
+                </div>
+
+                <!-- About Us Section -->
+                <div class="footer-column">
+                    <h3>ABOUT US</h3>
+                    <p>HealthEase is committed to delivering exceptional healthcare services with compassion and
+                        expertise.</p>
+                    <p>Your well-being is our mission, and your health is our priority.</p>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-column footer-contact">
+                    <h3 class="contact-phone">+92 <span>324 000000 </span></h3>
+                    <p>muhammadshaarif@gmail.com</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p class="copyright">Copyright ©2026 All rights reserved</p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="hgi hgi-stroke hgi-new-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="hgi hgi-stroke hgi-facebook-02"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="hgi hgi-stroke hgi-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="hgi hgi-stroke hgi-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
