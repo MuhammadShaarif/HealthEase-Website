@@ -7,17 +7,30 @@
 
 :root {
     --primary-background: #f2feff;
-    /* --button-color: blue; */
     --text-light: white;
+    --blue-color: #0f61ef;
+    --text-dark: #001455;
+    --text-gray: #666;
+    --card-background: white;
+    --border-color: #e0e0e0;
+}
+
+body.dark-mode {
+    --primary-background: #1a1a1a;
+    --text-light: #1a1a1a;
+    --blue-color: #559af3;
+    --text-dark: #ffffff;
+    --text-gray: #b8b8b8;
+    --card-background: #2a2a2a;
+    --border-color: #404040;
+    background: #1a1a1a;
 }
 
 body {
     background: var(--primary-background);
-    /* position: relative; */
 }
 
 header {
-    /* background: rgb(15, 52, 67; */
     width: 100%;
     height: 80px;
     display: flex;
@@ -28,7 +41,6 @@ header {
     left: 0;
     background: var(--primary-background);
     z-index: 1000;
-
 }
 
 .nav {
@@ -65,9 +77,6 @@ header {
 }
 
 .nav-ul li a.active {
-    /* color: var(--button-color); */
-    /* color: linear-gradient(to left, #559af3, #1462f3, #559af3); */
-    /* color: #559af3; */
     color: #396cf0;
 }
 
@@ -91,7 +100,7 @@ header {
 .nav-toggle i {
     display: none;
     cursor: pointer;
-    color: #0f61ef;
+    color: var(--blue-color);
     font-size: 25px;
     transition: transform 0.3s ease;
 }
@@ -115,6 +124,31 @@ header {
     background-position: right;
     transform: translateY(-2px);
     box-shadow: 0 5px 15px rgba(21, 98, 243, 0.3);
+}
+
+/* Theme Toggle */
+.theme-toggle {
+    display: flex;
+    gap: 10px;
+}
+
+.theme-toggle i {
+    cursor: pointer;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+    color: var(--blue-color);
+}
+
+.theme-toggle i:hover {
+    transform: scale(1.1);
+}
+
+#sun {
+    display: none;
+}
+
+#moon {
+    display: block;
 }
 
 /* ========== RESPONSIVE DESIGN ========== */
@@ -233,7 +267,7 @@ header {
     }
 
     .home-area .main-home {
-        width: 90%;
+        width: 90% !important;
         margin-left: 5%;
         min-height: auto;
         padding: 30px 20px;
@@ -330,7 +364,7 @@ header {
     min-height: 100vh;
     display: flex;
     padding-top: 80px;
-    background-image: url(img/h1_hero.png);
+    background-image: url(img/hero.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -364,7 +398,7 @@ header {
 }
 
 .home-area div h1 span {
-    color: rgb(31, 43, 123);
+    color: rgb(57, 108, 240);
 }
 
 .home-area div p {
@@ -388,17 +422,14 @@ header {
     gap: 10px;
 }
 
+.home-area div button a {
+    text-decoration: none;
+    color: var(--text-light);
+}
+
 .appointment-btn button:hover {
     background-position: right;
 }
-
-
-
-
-
-
-
-
 
 
 
@@ -415,7 +446,7 @@ header {
 .about-section {
     width: 100%;
     padding: 80px 0;
-    background: #ffffff;
+    background: var(--primary-background);
 }
 
 .about-container {
@@ -426,11 +457,15 @@ header {
     align-items: center;
     justify-content: space-between;
     gap: 60px;
+    background: var(--card-background);
+    border-radius: 15px;
+    padding: 50px 40px;
 }
 
 .about-content {
     flex: 1;
     max-width: 500px;
+    margin-top: 30px;
 }
 
 .about-label {
@@ -477,6 +512,11 @@ header {
     max-width: 320px;
 }
 
+.about-buttons .btn-primary a {
+    text-decoration: none;
+    color: white;
+}
+
 .about-buttons .btn-primary {
     padding: 14px 30px;
     background-image: linear-gradient(to right, #1462f3, #559af3);
@@ -513,6 +553,11 @@ header {
     justify-content: space-between;
     gap: 10px;
     transition: all 0.3s ease;
+}
+
+.about-buttons .btn-secondary a {
+    text-decoration: none;
+    color: #001455;
 }
 
 .about-buttons .btn-secondary:hover {
@@ -595,11 +640,6 @@ header {
         font-size: 14px;
     }
 }
-
-
-
-
-
 
 
 
@@ -2155,4 +2195,293 @@ footer {
         flex-direction: column;
         gap: 5px;
     }
+}
+
+
+/* ========== DARK MODE OVERRIDES ========== */
+body.dark-mode {
+    color: var(--text-dark);
+}
+
+/* Header in dark mode */
+body.dark-mode header {
+    background: #2a2a2a;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .logo a {
+    color: var(--text-dark);
+}
+
+body.dark-mode .nav-ul li a {
+    color: var(--text-gray);
+}
+
+body.dark-mode .nav-ul li a:hover,
+body.dark-mode .nav-ul li a.active {
+    color: var(--blue-color);
+}
+
+body.dark-mode .appointment-btn button a {
+    color: var(--text-dark);
+}
+
+/* Mobile menu in dark mode */
+body.dark-mode .nav-ul.active {
+    background: #2a2a2a;
+}
+
+body.dark-mode .nav-ul li a {
+    color: #b8b8b8;
+}
+
+body.dark-mode .nav-ul li a:hover,
+body.dark-mode .nav-ul li a.active {
+    color: var(--blue-color);
+}
+
+/* Hero sections in dark mode - Keep images, add dark overlay */
+body.dark-mode .home-area {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url(img/hero.png);
+}
+
+body.dark-mode .home-area div button a {
+    color: var(--text-dark);
+}
+
+body.dark-mode .about-hero,
+body.dark-mode .doctors-hero,
+body.dark-mode .appointment-hero,
+body.dark-mode .contact-hero {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        linear-gradient(135deg, #e0f0ff 0%, #f2feff 100%);
+}
+
+body.dark-mode .home-area .main-home,
+body.dark-mode .about-hero-content h1,
+body.dark-mode .doctors-hero-content h1,
+body.dark-mode .appointment-hero-content h1,
+body.dark-mode .contact-hero-content h1 {
+    color: #ffffff !important;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+body.dark-mode .home-area .main-home h1 {
+    color: #ffffff !important;
+    /* text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); */
+}
+
+body.dark-mode .home-area .home-content p:first-child {
+    color: #e0e0e0 !important;
+    /* text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8); */
+}
+
+body.dark-mode .home-area .main-home p,
+body.dark-mode .about-hero-content p,
+body.dark-mode .doctors-hero-content p,
+body.dark-mode .appointment-hero-content p,
+body.dark-mode .contact-hero-content p {
+    color: #d0d0d0 !important;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* Cards and boxes in dark mode */
+body.dark-mode .about-section .about-container,
+body.dark-mode .mission-box,
+body.dark-mode .vision-box,
+body.dark-mode .feature-box,
+body.dark-mode .department-card,
+body.dark-mode .doctor-card,
+body.dark-mode .info-card,
+body.dark-mode .info-card-small,
+body.dark-mode .guideline-item,
+body.dark-mode .booking-form-wrapper,
+body.dark-mode .confirmation-wrapper,
+body.dark-mode .form-container {
+    background: var(--card-background);
+}
+
+/* About section specific fixes */
+body.dark-mode .about-section {
+    background: var(--primary-background);
+}
+
+body.dark-mode .about-label {
+    color: var(--blue-color);
+}
+
+/* IMPORTANT: Override hardcoded heading colors */
+body.dark-mode .about-content h2 {
+    color: #ffffff !important;
+}
+
+body.dark-mode .about-section h2 span {
+    color: var(--blue-color);
+}
+
+body.dark-mode .about-description,
+body.dark-mode .about-section p {
+    color: var(--text-gray);
+}
+
+/* Departments section specific fixes */
+body.dark-mode .departments-section {
+    background: var(--primary-background);
+}
+
+body.dark-mode .section-label {
+    color: var(--blue-color);
+}
+
+/* IMPORTANT: Override hardcoded heading colors for departments */
+body.dark-mode .section-header h2 {
+    color: #ffffff !important;
+}
+
+body.dark-mode .section-header p {
+    color: var(--text-gray);
+}
+
+/* Department card titles */
+body.dark-mode .department-card h3 {
+    color: var(--text-dark);
+}
+
+body.dark-mode .mission-box h2,
+body.dark-mode .vision-box h2,
+body.dark-mode .feature-box h3,
+body.dark-mode .info-card h3,
+body.dark-mode .info-card-small h3,
+body.dark-mode .guideline-content h4,
+body.dark-mode .form-header h2,
+body.dark-mode .confirmation-content h2 {
+    color: var(--text-dark);
+}
+
+body.dark-mode .mission-box p,
+body.dark-mode .vision-box p,
+body.dark-mode .feature-box p,
+body.dark-mode .department-card p,
+body.dark-mode .doctor-specialty,
+body.dark-mode .doctor-experience,
+body.dark-mode .doctor-description,
+body.dark-mode .info-card p,
+body.dark-mode .info-card-small p,
+body.dark-mode .guideline-content p {
+    color: var(--text-gray);
+}
+
+/* Doctors page filter section in dark mode */
+body.dark-mode .filter-section {
+    background: var(--card-background);
+}
+
+body.dark-mode .filter-btn {
+    background: transparent;
+    color: var(--text-dark);
+    border-color: var(--border-color);
+}
+
+body.dark-mode .filter-btn:hover,
+body.dark-mode .filter-btn.active {
+    background: var(--blue-color);
+    color: white;
+    border-color: var(--blue-color);
+}
+
+/* Doctor cards in dark mode */
+body.dark-mode .doctor-card {
+    background: var(--card-background);
+}
+
+body.dark-mode .doctor-info h3 {
+    color: var(--text-dark);
+}
+
+/* Section headings in dark mode */
+body.dark-mode .mission-vision,
+body.dark-mode .why-choose-us,
+body.dark-mode .appointment-info-section,
+body.dark-mode .contact-info-section {
+    background: var(--primary-background);
+}
+
+/* Fix Why Choose heading visibility */
+body.dark-mode .why-container h2 {
+    color: #ffffff !important;
+}
+
+/* Fix appointment guidelines heading visibility */
+body.dark-mode .guidelines-container h2 {
+    color: #ffffff !important;
+}
+
+body.dark-mode .why-container .subtitle {
+    color: var(--text-gray);
+}
+
+/* Forms in dark mode */
+body.dark-mode .form-group input,
+body.dark-mode .form-group select,
+body.dark-mode .form-group textarea {
+    background: var(--card-background);
+    color: var(--text-dark);
+    border-color: var(--border-color);
+}
+
+body.dark-mode .form-group label {
+    color: var(--text-dark);
+}
+
+body.dark-mode .time-slot-btn {
+    background: var(--card-background);
+    color: var(--text-dark);
+    border-color: var(--border-color);
+}
+
+body.dark-mode .time-slots input[type="radio"]:checked+.time-slot-btn {
+    background: var(--blue-color);
+    color: white;
+}
+
+/* Detail items in dark mode */
+body.dark-mode .detail-item {
+    border-bottom-color: var(--border-color);
+}
+
+body.dark-mode .detail-item strong {
+    color: var(--text-dark);
+}
+
+body.dark-mode .detail-item span {
+    color: var(--text-gray);
+}
+
+/* Stats section should stay as is (already has dark background) */
+body.dark-mode .stats-section {
+    background: linear-gradient(135deg, #396cf0, #1462f3);
+}
+
+/* Footer in dark mode */
+body.dark-mode footer {
+    background: #2a2a2a;
+}
+
+body.dark-mode .footer-logo span,
+body.dark-mode .footer-column h3 {
+    color: var(--text-dark);
+}
+
+body.dark-mode .footer-column p,
+body.dark-mode .copyright {
+    color: var(--text-gray);
+}
+
+body.dark-mode .newsletter-form input {
+    background: var(--card-background);
+    border-color: var(--border-color);
+    color: var(--text-dark);
 }

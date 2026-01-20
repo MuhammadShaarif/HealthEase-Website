@@ -1,3 +1,36 @@
+// ========== THEME TOGGLE ==========
+// Get theme toggle elements
+const sunIcon = document.getElementById('sun');
+const moonIcon = document.getElementById('moon');
+
+// Check if elements exist (theme toggle is present)
+if (sunIcon && moonIcon) {
+    // Check for saved theme preference or default to light mode
+    const currentTheme = localStorage.getItem('theme');
+    if (currentTheme === 'dark') {
+        document.body.classList.add('dark-mode');
+        sunIcon.style.display = 'block';
+        moonIcon.style.display = 'none';
+    }
+
+    // Toggle to dark mode when moon icon is clicked
+    moonIcon.addEventListener('click', () => {
+        document.body.classList.add('dark-mode');
+        localStorage.setItem('theme', 'dark');
+        sunIcon.style.display = 'block';
+        moonIcon.style.display = 'none';
+    });
+
+    // Toggle to light mode when sun icon is clicked
+    sunIcon.addEventListener('click', () => {
+        document.body.classList.remove('dark-mode');
+        localStorage.setItem('theme', 'light');
+        sunIcon.style.display = 'none';
+        moonIcon.style.display = 'block';
+    });
+}
+
+
 // ========== MOBILE MENU TOGGLE ==========
 const navUl = document.querySelector(".nav-ul");
 const hamburgerOpen = document.getElementById("hamgburger-open");
@@ -30,6 +63,21 @@ navLinks.forEach(link => {
         }
     });
 });
+
+const sun = document.querySelector("#sun")
+const moon = document.querySelector("#moon")
+
+moon.addEventListener("click", () => {
+    document.body.classList.add("dark-mode")
+    moon.style.display = "none"
+    sun.style.display = "block"
+})
+sun.addEventListener("click", () => {
+    document.body.classList.remove("dark-mode")
+    sun.style.display = "none"
+    moon.style.display = "block"
+})
+
 
 // Handle window resize - close mobile menu if switching to desktop view
 window.addEventListener("resize", () => {
@@ -184,7 +232,7 @@ if (counters.length > 0) {
             } else {
                 counter.textContent = displayValue + '+';
             }
-        }, 20);
+        }, 40);
     }
 
     // Start all counters when page loads
